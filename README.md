@@ -1,5 +1,11 @@
 # Machine-Learning
 Machine Learning Projects
+
+## About
+This repository contains end-to-end machine learning projects meant for learning and portfolio demonstration. It showcases workflows for data preprocessing, feature engineering, model training, evaluation, and simple deployment using Flask. The projects focus on practical applications (NLP-based fake news detection and student grade prediction) and include code, datasets, and instructions to reproduce results.
+
+Contributions, improvements, and additional example projects are welcome — see the Contributing section below for how to add or improve content.
+
 1. Fake News Detection using NLP & ML
 📌 Overview
 This project builds a machine learning pipeline to classify news articles as real or fake using Natural Language Processing (NLP) techniques.
@@ -60,3 +66,6 @@ Model evaluation (accuracy, R², MAE, RMSE)
 Flask web deployment
 
 Data preprocessing and feature engineering
+
+## Contributing
+Feel free to open issues or pull requests to add projects, improve documentation, or fix bugs. Include tests and instructions for reproducing results where applicable.
